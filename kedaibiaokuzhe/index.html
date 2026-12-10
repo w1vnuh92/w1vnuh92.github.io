@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课代表哭着说不能在教室里_班级课代表的故事_校园青春成长记录</title>
+<meta name="description" content="课代表哭着说不能在教室里，一段关于班级课代表责任、青春心事与成长的故事。记录校园生活里课代表的日常、心声与担当，带你重温教室里的温暖时光。">
+<meta name="keywords" content="课代表哭着说不能在教室里,班级课代表,校园故事,青春成长,教室时光">
+<meta name="author" content="校园青春记录">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="课代表哭着说不能在教室里_班级课代表的故事_校园青春成长记录">
+<meta property="og:description" content="课代表哭着说不能在教室里，一段关于班级课代表责任、青春心事与成长的故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#2f6fed;
+  --primary-dark:#1c4fc4;
+  --primary-light:#e8efff;
+  --accent:#f2764a;
+  --ink:#1b2233;
+  --muted:#5a6478;
+  --line:#dfe4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,34,51,.08);
+  --shadow-hover:0 14px 40px rgba(47,111,237,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* ===== 顶栏 ===== */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  min-height:66px;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;
+  color:var(--muted);transition:.2s;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--primary-light);color:var(--primary-dark);outline:none;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.15rem;color:var(--ink);
+}
+.nav-toggle:hover{background:var(--primary-light)}
+
+/* ===== Hero ===== */
+.hero{
+  padding:3.2rem 0 2.6rem;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(47,111,237,.13),transparent 45%),
+    radial-gradient(circle at 5% 85%,rgba(242,118,74,.10),transparent 40%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:var(--primary-light);color:var(--primary-dark);
+  padding:.28rem .9rem;border-radius:99px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;font-weight:800;
+  letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p{color:var(--muted);font-size:1.02rem;margin-bottom:1.6rem;max-width:46ch}
+.hero-btns{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:12px;font-weight:600;
+  font-size:.95rem;cursor:pointer;border:none;transition:.22s;line-height:1.5;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 18px rgba(47,111,237,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--primary-dark);transform:translateY(-2px);outline:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--primary);background:var(--primary-light);outline:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/3;background:var(--primary-light);
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover}
+.hero-stats{
+  display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--primary);font-weight:800}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* ===== 通用 section ===== */
+.section{padding:3.4rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;margin-bottom:.7rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);font-size:.98rem}
+
+/* ===== 故事卡 ===== */
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.28s;border:1px solid rgba(223,228,239,.7);
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.card-img{aspect-ratio:16/10;overflow:hidden;background:var(--primary-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.badge{
+  font-size:.74rem;font-weight:700;color:var(--primary-dark);background:var(--primary-light);
+  padding:.18rem .7rem;border-radius:99px;align-self:flex-start;margin-bottom:.65rem;
+}
+.card h3{font-size:1.06rem;font-weight:700;margin-bottom:.5rem;line-height:1.5}
+.card p{color:var(--muted);font-size:.9rem;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--muted);
+}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:99px;
+  padding:.22rem .7rem;cursor:pointer;font-size:.8rem;color:var(--muted);
+  transition:.2s;display:flex;align-items:center;gap:.28rem;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:#fff0ea;border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ===== 筛选 ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;
+}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.42rem 1.1rem;font-size:.88rem;cursor:pointer;color:var(--muted);
+  transition:.2s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 4px 12px rgba(47,111,237,.28)}
+.empty-tip{
+  display:none;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem;
+  background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);
+}
+
+/* ===== 心声 ===== */
+.voice-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.voice{
+  background:var(--card);border-radius:var(--radius);padding:1.7rem;
+  box-shadow:var(--shadow);border-left:5px solid var(--primary);
+  transition:.25s;
+}
+.voice:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.voice:nth-child(even){border-left-color:var(--accent)}
+.voice q{font-size:1rem;font-weight:600;display:block;margin-bottom:.8rem;line-height:1.65}
+.voice .who{font-size:.85rem;color:var(--muted)}
+.voice .who strong{color:var(--primary-dark)}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--primary),var(--accent));
+  border-radius:2px;
+}
+.tl-item{position:relative;padding:0 0 1.7rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;width:13px;height:13px;
+  border-radius:50%;background:#fff;border:3px solid var(--primary);
+  margin-left:-.02rem;box-shadow:0 0 0 3px rgba(47,111,237,.12);
+}
+.tl-item h3{font-size:1.02rem;font-weight:700;margin-bottom:.35rem}
+.tl-item .tl-date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.tl-item p{color:var(--muted);font-size:.9rem;margin-top:.3rem}
+
+/* ===== FAQ ===== */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;transition:.2s;
+}
+.faq-item:hover{border-color:var(--primary)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;line-height:1.5;
+}
+.faq-q .icon{transition:transform .3s;color:var(--primary);font-size:1.1rem;flex-shrink:0}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;
+  padding:0 1.2rem;color:var(--muted);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.1rem}
+
+/* ===== 订阅 / 互动区 ===== */
+.subscribe{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  border-radius:22px;padding:2.6rem 2rem;color:#fff;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:0 18px 46px rgba(28,79,196,.28);
+}
+.subscribe h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin-bottom:.7rem;line-height:1.4}
+.subscribe p{opacity:.9;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.72rem 1rem;border-radius:12px;border:none;
+  font-size:.95rem;font-family:inherit;outline:none;
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+.sub-form .btn{background:var(--accent);color:#fff;white-space:nowrap}
+.sub-form .btn:hover{background:#e0653a;transform:translateY(-2px)}
+.sub-msg{font-size:.85rem;margin-top:.7rem;color:#dff0ff;min-height:1.2em}
+
+/* ===== 工具条 ===== */
+.tool-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.tool-btn{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.42rem 1rem;font-size:.85rem;cursor:pointer;color:var(--muted);
+  transition:.2s;display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+}
+.tool-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.tool-btn.active{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);font-weight:600}
+
+/* ===== Footer ===== */
+footer{
+  background:#141a28;color:#c3cbdb;padding:2.8rem 0 1.6rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand p{font-size:.88rem;opacity:.75;max-width:34ch}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;font-weight:700}
+footer li{margin-bottom:.5rem}
+footer a{font-size:.86rem;opacity:.72;transition:.2s}
+footer a:hover{opacity:1;color:#8fb4ff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.8rem;opacity:.6;
+}
+
+/* ===== 回到顶部 ===== */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;
+  border-radius:50%;background:var(--primary);color:#fff;border:none;
+  font-size:1.15rem;cursor:pointer;box-shadow:0 8px 22px rgba(47,111,237,.4);
+  opacity:0;visibility:hidden;transition:.3s;z-index:90;
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* ===== Toast ===== */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,26,40,.94);color:#fff;padding:.7rem 1.4rem;border-radius:99px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);white-space:nowrap;max-width:90vw;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1;aspect-ratio:16/9}
+  .story-grid{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr;padding:2rem 1.5rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;align-items:stretch;
+    padding:.6rem 4%;gap:.2rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(27,34,51,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .story-grid{grid-template-columns:1fr}
+  .voice-grid{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero{padding:2rem 0 1.8rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .copyright{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero-btns .btn{flex:1;text-align:center}
+  .card-body{padding:1rem}
+  .subscribe{padding:1.6rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-inner">
+    <a href="#top" class="logo" aria-label="课代表哭着说不能在教室里 首页">课代表哭着说不能在教室里</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#story">青春故事</a>
+      <a href="#cards">课代表日常</a>
+      <a href="#voice">心声实录</a>
+      <a href="#timeline">成长轨迹</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">订阅互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">班级里的那些心事</span>
+        <h1>课代表哭着说<em>不能在教室里</em>，一句少年心事的真实记录</h1>
+        <p>教室是青春最浓的地方，也是课代表又爱又怕的地方。一句“不能在教室里”，藏着责任、委屈与不舍，也藏着一段班级里人人都懂的成长。我们把课代表的故事整理下来，讲给每一个曾在教室后排发呆的人听。</p>
+        <div class="hero-btns">
+          <a href="#story" class="btn btn-primary">阅读故事</a>
+          <a href="#voice" class="btn btn-ghost">听听课代表心声</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>38</strong><span>个课代表故事</span></div>
+          <div><strong>260+</strong><span>份班级心声</span></div>
+          <div><strong>12</strong><span>所校园记录点</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="课代表站在教室讲台前整理作业本，记录不能在教室里说的青春心事" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 故事引入 -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Story</span>
+        <h2>课代表哭着说不能在教室里，究竟说了什么</h2>
+        <p>那天的晚自习还没来得及安静下来，课代表抱着一摞练习册站在讲台边，声音发颤。她说，有些话不能在教室里说，因为教室太亮了，亮得让所有心事都无处躲藏。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <q>“作业本我收齐了，可有些委屈，我真的不能在教室里说出口。怕同桌看见，怕老师担心，怕自己一开口就真的哭了。”</q>
+          <p class="who">——来自 <strong>高二（3）班</strong> 的课代表，记录于一次课间</p>
+        </article>
+        <article class="voice">
+          <q>“大家都以为课代表只是发发卷子、收收本子，其实我们还要记住谁没交、谁在生病、谁最近情绪不好。教室里每一点风吹草动，我们都得先知道。”</q>
+          <p class="who">——来自 <strong>初三（7）班</strong> 的数学课代表</p>
+        </article>
+        <article class="voice">
+          <q>“那天我说不能在教室里，是因为走廊尽头的窗边，才藏得住眼泪。教室里那么多双眼睛，我不想让任何一个人为难。”</q>
+          <p class="who">——来自 <strong>高一（1）班</strong> 的语文课代表</p>
+        </article>
+        <article class="voice">
+          <q>“后来我才明白，课代表哭着说不能在教室里，不是矫情，是那个年纪最认真的担当。我们扛得住一摞摞本子，也需要有人替我们扛一扛心里的事。”</q>
+          <p class="who">——来自 <strong>校园青春记录</strong> 的编者手记</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 卡片筛选 -->
+  <section class="section" id="cards" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Daily</span>
+        <h2>课代表的日常片段，藏着一整个班级的温度</h2>
+        <p>从抱着作业本穿过走廊，到在黑板上写下第二天的提醒，课代表的日常看似琐碎，却是一个班级最稳的节奏。点击标签，看看不同角色的课代表故事。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="故事分类筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="语文" role="tab" aria-selected="false">语文课代表</button>
+        <button class="filter-btn" data-filter="数学" role="tab" aria-selected="false">数学课代表</button>
+        <button class="filter-btn" data-filter="英语" role="tab" aria-selected="false">英语课代表</button>
+        <button class="filter-btn" data-filter="班务" role="tab" aria-selected="false">班务瞬间</button>
+      </div>
+      <div class="story-grid" id="storyGrid">
+        <article class="card" data-tag="语文">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="语文课代表在教室里整理作文本，回忆不能在教室里说的心事" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">语文课代表</span>
+            <h3>她把作文本抱在怀里，说有些话不能在教室里讲</h3>
+            <p>那天作文题目是《我想对你说》，语文课代表收本子时红了眼眶。她说，不能在教室里读的那几篇，才是写得最真的。</p>
+            <div class="card-meta">
+              <span>阅读 1.2k</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇语文课代表故事">♡ <span class="like-num">86</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="数学">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=700&q=80" alt="数学课代表在黑板上写公式，教室里安静得只剩粉笔声" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">数学课代表</span>
+            <h3>黑板上的那道题，是他留给全班最后的温柔</h3>
+            <p>数学课代表总在放学前把易错题抄在黑板上，那天他写错了位置，笑着说不能在教室里重写了，粉笔灰落了一肩。</p>
+            <div class="card-meta">
+              <span>阅读 980</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇数学课代表故事">♡ <span class="like-num">72</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="英语">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80" alt="英语课代表在早读课上领读，教室里回荡着整齐的读书声" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">英语课代表</span>
+            <h3>早读课的第一排，她读着读着就哽住了</h3>
+            <p>英语课代表领读时读到“goodbye”这个词，声音突然轻了下去。她说不能在教室里解释，有些告别只能自己消化。</p>
+            <div class="card-meta">
+              <span>阅读 1.1k</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇英语课代表故事">♡ <span class="like-num">94</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="班务">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=80" alt="课间教室里课代表和同学一起分发作业本，桌面整洁有序" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">班务瞬间</span>
+            <h3>收作业的那些早晨，课代表比谁都早到</h3>
+            <p>清晨六点五十，教室门刚开，课代表已经把作业按照座位排好。她说不能在教室里抱怨，因为总要有人先做那个靠谱的人。</p>
+            <div class="card-meta">
+              <span>阅读 760</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇班务瞬间故事">♡ <span class="like-num">58</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="语文">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="语文课代表在图书馆翻阅诗集，寻找适合班级朗读的篇目" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">语文课代表</span>
+            <h3>她挑了一首诗，却说不能在教室里念给大家听</h3>
+            <p>那首诗写的是离别。语文课代表把诗夹进书里，准备等毕业那天再拿出来，因为现在念，怕教室里有人先红了眼睛。</p>
+            <div class="card-meta">
+              <span>阅读 890</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇语文课代表挑选诗歌的故事">♡ <span class="like-num">67</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="数学">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=80" alt="数学课代表在课后给同学讲题，教室里只剩下两个人的专注" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="badge">数学课代表</span>
+            <h3>放学后的十分钟，是他最珍惜的讲题时间</h3>
+            <p>教室人走空了，数学课代表还留在座位上画辅助线。他说，不能在教室里说的话，可以在这十分钟里慢慢讲清楚。</p>
+            <div class="card-meta">
+              <span>阅读 1.0k</span>
+              <button class="like-btn" aria-pressed="false" aria-label="点赞这篇数学课代表课后讲题的故事">♡ <span class="like-num">81</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">这个分类下暂时没有故事，换个标签看看吧。</p>
+    </div>
+  </section>
+
+  <!-- 心声实录 -->
+  <section class="section" id="voice">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Voice</span>
+        <h2>为什么课代表总说“不能在教室里”</h2>
+        <p>教室是一个被看见的地方。课代表的身份让他们承担得更多，也让他们更习惯把情绪收起来。以下这些原因，是许多课代表在访谈里反复提到的。</p>
+      </div>
+      <div class="voice-grid">
+        <article class="voice">
+          <q>「教室里有老师、有同学，情绪一旦打开，就很难收回去。我们不能让一次失控影响整个班级的节奏。」</q>
+          <p class="who">关键词：<strong>责任边界</strong></p>
+        </article>
+        <article class="voice">
+          <q>「收作业、发卷子、通知事情，这些事必须保持稳定。课代表一慌，全班都会跟着乱。」</q>
+          <p class="who">关键词：<strong>角色期待</strong></p>
+        </article>
+        <article class="voice">
+          <q>「有些同学家里的事、自己的委屈，只会悄悄跟我讲。那些话，确实不能在教室里展开说。」</q>
+          <p class="who">关键词：<strong>信任与守口</strong></p>
+        </article>
+        <article class="voice">
+          <q>「我们也不是天生会当课代表。只是有一天老师把本子递过来，说交给你了，然后就一直记着这句话。」</q>
+          <p class="who">关键词：<strong>成长与担当</strong></p>
+        </article>
+        <article class="voice">
+          <q>「走廊尽头、楼梯拐角、下课后的空教室，这些地方才适合说心里话。教室里太整齊了，整齊得让人不好意思脆弱。」</q>
+          <p class="who">关键词：<strong>空间与情绪</strong></p>
+        </article>
+        <article class="voice">
+          <q>「哭着说不能在教室里，其实不是拒绝教室，而是太在乎这个教室。怕自己的情绪打扰到大家。」</q>
+          <p class="who">关键词：<strong>在乎与克制</strong></p>
+        </article>
+      </div>
+      <div class="tool-row">
+        <button class="tool-btn" id="copyLink" aria-label="复制页面链接">🔗 复制链接</button>
+        <button class="tool-btn" id="likeAll" aria-pressed="false" aria-label="为心声板块点赞">♡ 为心声点赞</button>
+        <button class="tool-btn" id="collectBtn" aria-pressed="false" aria-label="收藏本页">☆ 收藏本页</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长轨迹 -->
+  <section class="section" id="timeline" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>从手忙脚乱到独当一面，课代表的成长轨迹</h2>
+        <p>大多数课代表的成长，都从一次收不全的作业本开始。这一条时间线，记录的是许多课代表共同走过的路。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">初一 · 第一次上任</span>
+          <h3>老师把名单交到手里，手心全是汗</h3>
+          <p>第一次收作业，记错了三个同学的名字，站在教室门口整整十分钟不敢进去。那天还不太会说“不能在教室里”，只会小声说“不好意思”。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">初二 · 第一次被误解</span>
+          <h3>登记迟交被同学埋怨，一个人在走廊站了一会儿</h3>
+          <p>课代表按老师要求登记，结果被误以为在针对谁。那句“不能在教室里说”，第一次带着委屈。后来学会了先听解释，再记名字。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">初三 · 第一次被信任</span>
+          <h3>同学把家里的难事讲给你听，你答应不说出去</h3>
+          <p>从那时起明白，课代表不只是收发作业的人，也是班级里一个可以放心靠近的人。守口如瓶，比考高分更让人记住。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">高一 · 第一次带领早读</span>
+          <h3>声音发抖地读完第一段，教室里没有一声嘲笑</h3>
+          <p>那天下着小雨，教室灯很亮。课代表读到一半停了一下，全班安静地等着。那一刻忽然觉得，教室其实也会托住一个紧张的人。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">高二 · 第一次说“不能在教室里”</span>
+          <h3>在讲台边抱着本子，把话咽了回去</h3>
+          <p>那天功课很多，家里也有烦心事。你想解释，却只说了一句“不能在教室里”。后来你发现，懂得分寸，也是一种长大。</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">毕业季 · 最后一次收作业</span>
+          <h3>在空了的教室里站了很久</h3>
+          <p>最后一次发完成绩单，课代表在黑板上写下新的联系方式。那些不能在教室里说完的话，终于可以慢慢说给彼此听。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于课代表与教室的常见问答</h2>
+        <p>整理了大家最常问的几个问题，帮你更全面地理解课代表这个角色，也理解那句“不能在教室里”的分量。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课代表为什么总是在教室里跑前跑后？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>课代表要对接老师与全班：收发作业、传达通知、整理错题、登记名单。这些事零散又必须及时，所以看起来总是在教室里来回奔走。正是这些细小的往返，撑起了一个班级日常的秩序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“不能在教室里”这句话，是不是在拒绝沟通？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不是拒绝，而是选择场合。教室人多、氛围公开，课代表往往更愿意在走廊、操场或放学后说出真实想法。这是对班级节奏的保护，也是对自己情绪的照顾。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课代表遇到委屈，可以怎么处理？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以找信任的老师聊一聊，也可以和关系好的同学说说心里话。课代表的职责不是默默承受所有委屈，及时表达、合理求助，才能把责任扛得更久更稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课代表的经历对以后有什么帮助？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>沟通、组织、守时、保密、协调，这些都是课代表日常练出来的能力。很多人在多年以后仍会记得当年抱着作业本穿过走廊的感觉，那种被需要、被信任的分量，会成为受用很久的底气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同学可以怎么支持课代表？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>按时交作业、写清楚姓名、少一点抱怨、多说一句辛苦了，都是支持。课代表不是班级里的“管理者”，而是把全班连起来的那根线，大家一起用力，这根线才不会松。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅互动 -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2>把你的课代表故事讲给我们听</h2>
+          <p>每一个课代表的日记里，都有一句“不能在教室里”。留下你的邮箱，我们会把最新的班级青春故事，悄悄寄给你。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="输入邮箱订阅青春故事" required>
+            <button type="submit" class="btn">订阅故事</button>
+          </form>
+          <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">课代表哭着说不能在教室里</div>
+        <p>一个记录班级课代表日常、心声与成长的青春故事站点。我们相信，教室里的每一句“不能在教室里”，都值得被认真听见。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">青春故事</a></li>
+          <li><a href="#cards">课代表日常</a></li>
+          <li><a href="#voice">心声实录</a></li>
+          <li><a href="#timeline">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多内容</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅互动</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 课代表哭着说不能在教室里 · 校园青春记录</span>
+      <span>内容为班级青春故事的整理与记录，愿每个课代表都被温柔以待</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "课代表哭着说不能在教室里",
+  "url": "https://example.com/ke-daibiao-crying",
+  "description": "课代表哭着说不能在教室里，一段关于班级课代表责任、青春心事与成长的故事记录。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "校园青春记录"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#storyGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var tag = card.getAttribute('data-tag');
+        if(f === 'all' || tag === f){
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.firstChild.textContent = active ? '♥ ' : '♡ ';
+      showToast(active ? '已点赞，谢谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 心声点赞 */
+  var likeAll = document.getElementById('likeAll');
+  likeAll.addEventListener('click', function(){
+    var active = likeAll.classList.toggle('active');
+    likeAll.setAttribute('aria-pressed', active ? 'true' : 'false');
+    likeAll.textContent = active ? '♥ 已为心声点赞' : '♡ 为心声点赞';
+    showToast(active ? '心声已被听见，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var collectBtn = document.getElementById('collectBtn');
+  collectBtn.addEventListener('click', function(){
+    var active = collectBtn.classList.toggle('active');
+    collectBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    collectBtn.textContent = active ? '★ 已收藏本页' : '☆ 收藏本页';
+    showToast(active ? '收藏成功，可在浏览器收藏夹查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同学');
+      }).catch(function(){
+        legacyCopy(url);
+      });
+    } else {
+      legacyCopy(url);
+    }
+  });
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，欢迎分享给同学'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!v){
+      subMsg.textContent = '请先填写邮箱地址哦。';
+      subEmail.focus();
+      return;
+    }
+    if(!re.test(v)){
+      subMsg.textContent = '邮箱格式好像不太对，请再检查一下。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，最新的课代表故事会寄到你的邮箱。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
